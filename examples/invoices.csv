@@ -1,0 +1,12 @@
+vendor,invoice_id,issued,currency,amount
+Aster Paper,AP-101,2026-11-01,INR,12000.00
+Aster Paper,AP-102,2026-11-06,INR,5000.00
+Cedar Transport,CT-201,2026-11-01,INR,8000.00
+Cedar Transport,CT-202,2026-11-02,INR,3000.00
+Cedar Transport,CT-203,2026-11-03,INR,3000.00
+Mango Studio,MS-301,2026-11-04,INR,6000.00
+mango studio,ms-301,2026-11-04,INR,6000.00
+Quartz Office,QO-401,2026-11-05,INR,2400.00
+Quartz Office,QO-402,2026-11-08,INR,1600.00
+Northwind Parts,NP-501,2026-11-01,USD,1000.00
+Northwind Parts,NP-502,2026-11-05,USD,400.00

@@ -1,0 +1,17 @@
+payment_id,vendor,date,currency,amount,invoice_ref
+P-001,Aster Paper,2026-11-08,INR,7000.00,AP-101
+P-002,Aster Paper,2026-11-15,INR,5000.00,AP-101
+P-003,Aster Paper,2026-11-12,INR,2000.00,AP-102
+P-004,Cedar Transport,2026-11-05,INR,8000.00,CT-201
+P-005,Cedar Transport,2026-11-16,INR,-1000.00,CT-201
+P-006,Cedar Transport,2026-11-17,INR,3000.00,
+P-007,Mango Studio,2026-11-20,INR,6000.00,MS-301
+P-008,Quartz Office,2026-11-21,INR,2400.00,QO-401
+p-008,Quartz Office,2026-11-21,INR,2400.00,QO-401
+P-010,Quartz Office,2026-11-20,INR,2000.00,QO-402
+P-011,Quartz Office,2026-11-22,INR,1600.00,QO-402
+P-012,Northwind Parts,2026-11-07,USD,600.00,NP-501
+P-013,Northwind Parts,2026-11-10,USD,400.00,NP-501
+P-014,Northwind Parts,2026-11-11,INR,400.00,NP-502
+P-015,Unknown Fabrication,2026-11-12,INR,550.00,UF-999
+P-016,Northwind Parts,2026-11-14,USD,-100.00,NP-502

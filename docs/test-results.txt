@@ -1,0 +1,39 @@
+test_ambiguous_payment_has_two_candidates_and_no_auto (test_core.ReconciliationTests.test_ambiguous_payment_has_two_candidates_and_no_auto) ... ok
+test_casefold_normalization_retains_source_text (test_core.ReconciliationTests.test_casefold_normalization_retains_source_text) ... ok
+test_changed_batch_rejected_no_mutation (test_core.ReconciliationTests.test_changed_batch_rejected_no_mutation) ... ok
+test_chronological_manual_reject_prior_refund (test_core.ReconciliationTests.test_chronological_manual_reject_prior_refund) ... ok
+test_concurrent_review_atomic (test_core.ReconciliationTests.test_concurrent_review_atomic) ... ok
+test_cross_currency_prevented (test_core.ReconciliationTests.test_cross_currency_prevented) ... ok
+test_csv_formula_injection_mitigated (test_core.ReconciliationTests.test_csv_formula_injection_mitigated) ... ok
+test_duplicate_batch_reimport_idempotent (test_core.ReconciliationTests.test_duplicate_batch_reimport_idempotent) ... ok
+test_duplicate_invoices_all_quarantined (test_core.ReconciliationTests.test_duplicate_invoices_all_quarantined) ... ok
+test_duplicate_payments_all_quarantined (test_core.ReconciliationTests.test_duplicate_payments_all_quarantined) ... ok
+test_exact_integer_cents (test_core.ReconciliationTests.test_exact_integer_cents) ... ok
+test_exact_reference_overpayment_remains_unallocated (test_core.ReconciliationTests.test_exact_reference_overpayment_remains_unallocated) ... ok
+test_export_preserves_excluded_payment_and_audit (test_core.ReconciliationTests.test_export_preserves_excluded_payment_and_audit) ... ok
+test_fixture_totals_exact (test_core.ReconciliationTests.test_fixture_totals_exact) ... ok
+test_invalid_dates_and_money (test_core.ReconciliationTests.test_invalid_dates_and_money) ... ok
+test_invalid_headers_and_shape (test_core.ReconciliationTests.test_invalid_headers_and_shape) ... ok
+test_invalid_input_is_atomic (test_core.ReconciliationTests.test_invalid_input_is_atomic) ... ok
+test_invalid_manual_note (test_core.ReconciliationTests.test_invalid_manual_note) ... ok
+test_manual_decision_updates_exact_balances (test_core.ReconciliationTests.test_manual_decision_updates_exact_balances) ... ok
+test_no_prior_refund (test_core.ReconciliationTests.test_no_prior_refund) ... ok
+test_no_silent_double_decision (test_core.ReconciliationTests.test_no_silent_double_decision) ... ok
+test_partial_payment_and_refund (test_core.ReconciliationTests.test_partial_payment_and_refund) ... ok
+test_payment_ref_other_vendor_not_auto (test_core.ReconciliationTests.test_payment_ref_other_vendor_not_auto) ... ok
+test_prepayment_stays_review (test_core.ReconciliationTests.test_prepayment_stays_review) ... ok
+test_reopen_auto_match_preserves_review_hold (test_core.ReconciliationTests.test_reopen_auto_match_preserves_review_hold) ... ok
+test_reopen_chronological_refund_constraint (test_core.ReconciliationTests.test_reopen_chronological_refund_constraint) ... ok
+test_reopen_holds_manual_review_and_audit (test_core.ReconciliationTests.test_reopen_holds_manual_review_and_audit) ... ok
+test_two_payments_settle_one_invoice (test_core.ReconciliationTests.test_two_payments_settle_one_invoice) ... ok
+test_actual_cli_fresh_db_and_export (test_web_cli.CliJourney.test_actual_cli_fresh_db_and_export) ... ok
+test_complete_web_review_export_journey (test_web_cli.HTTPJourney.test_complete_web_review_export_journey) ... ok
+test_csrf_and_host_rejected (test_web_cli.HTTPJourney.test_csrf_and_host_rejected) ... ok
+test_escaped_note (test_web_cli.HTTPJourney.test_escaped_note) ... ok
+test_no_arbitrary_file_download (test_web_cli.HTTPJourney.test_no_arbitrary_file_download) ... ok
+test_stale_and_invalid_review_rejected (test_web_cli.HTTPJourney.test_stale_and_invalid_review_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 3.511s
+
+OK

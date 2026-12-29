@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+<title id="title">VendorClose synthetic reconciliation results and workflow</title><desc id="desc">Invoice and payment CSV exports enter deterministic reconciliation. INR 35000 invoiced, 22600 allocated, 12400 outstanding. Eight review rows across currencies stay held until human decision.</desc>
+<rect width="1200" height="640" rx="24" fill="#f1f7f4"/>
+<rect x="24" y="24" width="1152" height="120" rx="20" fill="#113b3b"/>
+<g font-family="system-ui, sans-serif"><text x="56" y="76" font-size="42" font-weight="700" fill="#fff">VendorClose<tspan fill="#91d9ce">.</tspan></text>
+<text x="57" y="113" font-size="21" fill="#cce5dc">Local invoice-to-payment reconciliation · verified synthetic example</text>
+<g fill="white" stroke="#d7e5e2" stroke-width="2">
+<rect x="24" y="166" width="274" height="132" rx="14"/><rect x="316" y="166" width="274" height="132" rx="14"/><rect x="608" y="166" width="274" height="132" rx="14"/><rect x="900" y="166" width="276" height="132" rx="14"/></g>
+<g font-size="17" fill="#526d70"><text x="45" y="199">INR eligible invoices</text><text x="337" y="199">INR net allocated</text><text x="629" y="199">INR outstanding</text><text x="921" y="199">Held payment rows</text></g>
+<g font-size="34" font-weight="700" fill="#12343a"><text x="45" y="246">35,000.00</text><text x="337" y="246">22,600.00</text><text x="629" y="246">12,400.00</text><text x="921" y="246">8</text></g>
+<g font-size="14" fill="#526d70"><text x="45" y="274">Duplicate invoices excluded</text><text x="337" y="274">Exact references only</text><text x="629" y="274">Before manual review</text><text x="921" y="274">INR 7 · USD 1</text></g>
+<rect x="24" y="322" width="1152" height="270" rx="18" fill="#fff" stroke="#d7e5e2" stroke-width="2"/>
+<text x="48" y="363" font-size="25" font-weight="700" fill="#12343a">From raw exports to a defensible close pack</text>
+<g font-size="18" font-weight="600" fill="#12343a">
+<rect x="49" y="397" width="225" height="98" rx="12" fill="#eef5f3"/><text x="66" y="433">01  Import CSVs</text><text x="66" y="460" font-size="14" font-weight="400">Validate dates, exact cents, IDs</text>
+<rect x="317" y="397" width="225" height="98" rx="12" fill="#e1f0eb"/><text x="334" y="433">02  Exact matches</text><text x="334" y="460" font-size="14" font-weight="400">Partial payments and refunds</text>
+<rect x="585" y="397" width="225" height="98" rx="12" fill="#ffedc5"/><text x="602" y="433">03  Human review</text><text x="602" y="460" font-size="14" font-weight="400">Ambiguous / duplicates held</text>
+<rect x="853" y="397" width="225" height="98" rx="12" fill="#e1f0eb"/><text x="870" y="433">04  Export evidence</text><text x="870" y="460" font-size="14" font-weight="400">Balances, decisions, audit</text>
+</g>
+<g font-size="27" font-weight="700" fill="#078074"><text x="285" y="456">→</text><text x="553" y="456">→</text><text x="821" y="456">→</text></g>
+<rect x="48" y="519" width="1104" height="44" rx="9" fill="#113b3b"/>
+<text x="65" y="547" font-size="17" font-weight="600" fill="#fff">No uploads · no external APIs · no actual bank payments · no ambiguous auto-match</text>
+<text x="27" y="620" font-size="15" fill="#526d70">Illustration of verified fixture values, not a live dashboard screenshot or production performance claim.</text>
+</g></svg>
